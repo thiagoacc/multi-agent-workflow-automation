@@ -50,6 +50,10 @@ cd multi-agent-workflow-automation
 
 <img src="assets/dashboard.svg" alt="Dashboard de Arquitetura Multi-Agente" width="100%" />
 
+## 📈 Métricas Reais de Otimização
+
+<img src="assets/metrics.svg" alt="Métricas Reais de Limpeza e Contexto" width="100%" />
+
 ---
 
 ## 📊 O que muda na prática
