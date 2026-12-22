@@ -1,0 +1,27 @@
+{
+  "mcpServers": {
+    "claude-mem": {
+      "command": "C:\\Program Files\\nodejs\\node.exe",
+      "args": [
+        "<USERPROFILE>\\.claude\\plugins\\marketplaces\\thedotmack\\plugin\\scripts\\mcp-server.cjs"
+      ]
+    },
+    "fastsh": {
+      "command": "<LOCALAPPDATA>\\fastsh\\fastsh.exe",
+      "args": ["mcp"],
+      "tools": {
+        "run": { "eager": true },
+        "run_batch": { "eager": true },
+        "session": { "eager": true }
+      }
+    },
+    "context-mode": {
+      "command": "C:\\Program Files\\nodejs\\node.exe",
+      "args": [
+        "<APPDATA>\\npm\\node_modules\\context-mode\\server.mjs",
+        "--agent",
+        "gemini"
+      ]
+    }
+  }
+}

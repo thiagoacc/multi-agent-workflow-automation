@@ -1,0 +1,8 @@
+.env
+.env.*
+*credentials*
+*secret*
+*cookies*
+*.bak
+*.log
+node_modules/
