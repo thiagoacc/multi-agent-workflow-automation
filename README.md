@@ -43,6 +43,8 @@ flowchart LR
 | **Revisão opcional Anthropic** | Troca manual no seletor (`Opus/Sonnet 5.5`) | Nativo no `/estruturar` | Mantém histórico na mesma conversa |
 | **Skills sob demanda** | `selecao-automatica-skills.md` (busca no TSV) | `skillOverrides` + `otimizar-contexto.md` | Evita centenas de skills carregadas sempre |
 
+> **Aviso de latência (tradeoff real):** essa estrutura **aumenta o tempo de resposta** em tarefas maiores porque divide o trabalho entre subagentes, lê apenas trechos filtrados e valida cada etapa antes de avançar. Em troca, reduz drasticamente o desperdício de tokens, evita loops de tentativa e erro e mantém a janela de contexto limpa em sessões longas.
+
 ## Ferramentas e plugins de otimização ativos
 
 - **[`QwinkleTee/fastsh`](https://github.com/QwinkleTee/fastsh) (v1.6.0):** executor rápido para Windows (MCP + hook `PreToolUse`). Evita overhead de shell e pipes travados, com saída mais limpa.
