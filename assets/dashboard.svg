@@ -1,107 +1,88 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 500" width="1280" height="500" role="img" aria-label="Dashboard de Arquitetura Multi-Agente">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 460" width="1280" height="460" role="img" aria-label="Arquitetura Antigravity e Claude Code">
   <defs>
-    <linearGradient id="dBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#050814"/>
-      <stop offset="100%" stop-color="#0B1120"/>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090B"/>
+      <stop offset="100%" stop-color="#0F0F12"/>
     </linearGradient>
-    <linearGradient id="cardGlass" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.11"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.03"/>
+    <linearGradient id="card" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.015"/>
     </linearGradient>
-    <linearGradient id="rimBlue" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.55"/>
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.42"/>
-    </linearGradient>
-    <linearGradient id="rimAmber" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FCD34D" stop-opacity="0.5"/>
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.1"/>
-      <stop offset="100%" stop-color="#FB7185" stop-opacity="0.4"/>
-    </linearGradient>
-    <filter id="dBlur" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="34"/>
-    </filter>
   </defs>
 
-  <rect width="1280" height="500" rx="26" fill="url(#dBg)"/>
+  <rect width="1280" height="460" rx="20" fill="url(#bg)"/>
+  <rect x="0.75" y="0.75" width="1278.5" height="458.5" rx="19.25" fill="none" stroke="#27272A" stroke-width="1.5"/>
 
-  <!-- Ambient glass glow orbs -->
-  <g filter="url(#dBlur)">
-    <circle cx="290" cy="180" r="180" fill="#0EA5E9" fill-opacity="0.28"/>
-    <circle cx="960" cy="190" r="170" fill="#F97316" fill-opacity="0.24"/>
-    <circle cx="640" cy="430" r="160" fill="#6366F1" fill-opacity="0.2"/>
+  <text x="48" y="48" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#71717A" letter-spacing="1.6">ARQUITETURA OPERACIONAL · DIVISÃO POR MODELO E ESCALONAMENTO</text>
+
+  <!-- Antigravity Card (Blue accent) -->
+  <rect x="40" y="70" width="585" height="278" rx="16" fill="url(#card)" stroke="#27272A" stroke-width="1.2"/>
+  <rect x="40" y="70" width="585" height="3" rx="1.5" fill="#3B82F6"/>
+  <text x="68" y="108" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="18" font-weight="700" fill="#FAFAFA">Antigravity</text>
+  <text x="595" y="107" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#60A5FA" text-anchor="end">GEMINI 4 PIPELINE</text>
+
+  <g font-family="Segoe UI, Inter, -apple-system, sans-serif">
+    <rect x="68" y="128" width="529" height="42" rx="8" fill="#18181B" stroke="#27272A"/>
+    <circle cx="90" cy="149" r="4" fill="#3B82F6"/>
+    <text x="108" y="154" font-size="13" font-weight="600" fill="#E4E4E7">Pesquisa e leitura</text>
+    <text x="577" y="154" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="end">Hydrogen (Medium) · research</text>
+
+    <rect x="68" y="180" width="529" height="42" rx="8" fill="#18181B" stroke="#27272A"/>
+    <circle cx="90" cy="201" r="4" fill="#3B82F6"/>
+    <text x="108" y="206" font-size="13" font-weight="600" fill="#E4E4E7">Principal e execução</text>
+    <text x="577" y="206" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="end">Helium (Medium)</text>
+
+    <rect x="68" y="232" width="529" height="42" rx="8" fill="#18181B" stroke="#27272A"/>
+    <circle cx="90" cy="253" r="4" fill="#60A5FA"/>
+    <text x="108" y="258" font-size="13" font-weight="600" fill="#E4E4E7">Plano / 1ª escalada (2x erro)</text>
+    <text x="577" y="258" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="end">Neon (Medium) · somente leitura</text>
+
+    <rect x="68" y="284" width="529" height="42" rx="8" fill="#18181B" stroke="#27272A"/>
+    <circle cx="90" cy="305" r="4" fill="#2563EB"/>
+    <text x="108" y="310" font-size="13" font-weight="600" fill="#E4E4E7">Revisão / 2ª escalada</text>
+    <text x="577" y="310" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="end">Carbon (Medium) → volta ao Helium</text>
   </g>
 
-  <!-- Header -->
-  <text x="48" y="54" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="12" font-weight="700" fill="#94A3B8" letter-spacing="1.6">PAINEL DE ARQUITETURA · ESCALONAMENTO ANTI-LOOP</text>
+  <!-- Claude Code Card (Terracotta orange accent) -->
+  <rect x="655" y="70" width="585" height="278" rx="16" fill="url(#card)" stroke="#27272A" stroke-width="1.2"/>
+  <rect x="655" y="70" width="585" height="3" rx="1.5" fill="#D97757"/>
+  <text x="683" y="108" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="18" font-weight="700" fill="#FAFAFA">Claude Code</text>
+  <text x="1210" y="107" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#D97757" text-anchor="end">ESTEIRA /ESTRUTURAR</text>
 
-  <!-- Left Card: Antigravity -->
-  <rect x="40" y="76" width="585" height="292" rx="22" fill="url(#cardGlass)" stroke="url(#rimBlue)" stroke-width="1.3"/>
-  <text x="70" y="114" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="20" font-weight="700" fill="#F0F9FF">Antigravity</text>
-  <rect x="436" y="94" width="160" height="26" rx="13" fill="#0EA5E9" fill-opacity="0.18" stroke="#38BDF8" stroke-opacity="0.5"/>
-  <text x="516" y="111.5" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="11" font-weight="600" fill="#BAE6FD" text-anchor="middle">Gemini 4 Pipeline</text>
+  <g font-family="Segoe UI, Inter, -apple-system, sans-serif">
+    <rect x="683" y="128" width="529" height="42" rx="8" fill="#18181B" stroke="#27272A"/>
+    <circle cx="705" cy="149" r="4" fill="#D97757"/>
+    <text x="723" y="154" font-size="13" font-weight="600" fill="#E4E4E7">Pesquisador</text>
+    <text x="1192" y="154" font-size="12" font-weight="600" fill="#E6A995" text-anchor="end">Haiku · Read / Grep / Web</text>
 
-  <!-- AGY Flow Rows -->
-  <g font-family="Segoe UI, Inter, system-ui, sans-serif">
-    <rect x="70" y="138" width="525" height="44" rx="12" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.14"/>
-    <circle cx="94" cy="160" r="6" fill="#38BDF8"/>
-    <text x="114" y="165" font-size="13.5" font-weight="600" fill="#F8FAFC">Pesquisa / Leitura</text>
-    <text x="575" y="165" font-size="12.5" font-weight="600" fill="#7DD3FC" text-anchor="end">Hydrogen (Medium) · research</text>
+    <rect x="683" y="180" width="529" height="42" rx="8" fill="#18181B" stroke="#27272A"/>
+    <circle cx="705" cy="201" r="4" fill="#D97757"/>
+    <text x="723" y="206" font-size="13" font-weight="600" fill="#E4E4E7">Arquiteto / Anti-loop (2x erro)</text>
+    <text x="1192" y="206" font-size="12" font-weight="600" fill="#E6A995" text-anchor="end">Opus · briefing limpo</text>
 
-    <rect x="70" y="194" width="525" height="44" rx="12" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.14"/>
-    <circle cx="94" cy="216" r="6" fill="#60A5FA"/>
-    <text x="114" y="221" font-size="13.5" font-weight="600" fill="#F8FAFC">Principal / Execução</text>
-    <text x="575" y="221" font-size="12.5" font-weight="600" fill="#93C5FD" text-anchor="end">Helium (Medium) · etapa por etapa</text>
+    <rect x="683" y="232" width="529" height="42" rx="8" fill="#18181B" stroke="#27272A"/>
+    <circle cx="705" cy="253" r="4" fill="#D97757"/>
+    <text x="723" y="258" font-size="13" font-weight="600" fill="#E4E4E7">Execução principal</text>
+    <text x="1192" y="258" font-size="12" font-weight="600" fill="#E6A995" text-anchor="end">Sonnet · Médio / Alto</text>
 
-    <rect x="70" y="250" width="525" height="44" rx="12" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.14"/>
-    <circle cx="94" cy="272" r="6" fill="#818CF8"/>
-    <text x="114" y="277" font-size="13.5" font-weight="600" fill="#F8FAFC">Plano / 1ª escalada (2x erro)</text>
-    <text x="575" y="277" font-size="12.5" font-weight="600" fill="#A5B4FC" text-anchor="end">Neon (Medium) · somente leitura</text>
-
-    <rect x="70" y="306" width="525" height="44" rx="12" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.14"/>
-    <circle cx="94" cy="328" r="6" fill="#C084FC"/>
-    <text x="114" y="333" font-size="13.5" font-weight="600" fill="#F8FAFC">Revisão crítica / 2ª escalada</text>
-    <text x="575" y="333" font-size="12.5" font-weight="600" fill="#D8B4FE" text-anchor="end">Carbon (Medium) → volta ao Helium</text>
+    <rect x="683" y="284" width="529" height="42" rx="8" fill="#18181B" stroke="#27272A"/>
+    <circle cx="705" cy="305" r="4" fill="#71717A"/>
+    <text x="723" y="310" font-size="13" font-weight="600" fill="#E4E4E7">Limpeza segura (3 fases)</text>
+    <text x="1192" y="310" font-size="12" font-weight="600" fill="#A1A1AA" text-anchor="end">otimizar-contexto.md · backup</text>
   </g>
 
-  <!-- Right Card: Claude Code -->
-  <rect x="655" y="76" width="585" height="292" rx="22" fill="url(#cardGlass)" stroke="url(#rimAmber)" stroke-width="1.3"/>
-  <text x="685" y="114" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="20" font-weight="700" fill="#FFFBEB">Claude Code</text>
-  <rect x="1046" y="94" width="164" height="26" rx="13" fill="#F59E0B" fill-opacity="0.18" stroke="#FBBF24" stroke-opacity="0.5"/>
-  <text x="1128" y="111.5" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="11" font-weight="600" fill="#FDE68A" text-anchor="middle">Esteira /estruturar</text>
+  <!-- Bottom Sober Strip -->
+  <g font-family="Segoe UI, Inter, -apple-system, sans-serif">
+    <rect x="40" y="368" width="388" height="64" rx="12" fill="#111114" stroke="#27272A"/>
+    <text x="64" y="396" font-size="13.5" font-weight="700" fill="#FAFAFA">fastsh v1.6.0</text>
+    <text x="64" y="416" font-size="11.5" fill="#A1A1AA">Runner Windows + hook PreToolUse · SHA256</text>
 
-  <g font-family="Segoe UI, Inter, system-ui, sans-serif">
-    <rect x="685" y="138" width="525" height="44" rx="12" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.14"/>
-    <circle cx="709" cy="160" r="6" fill="#FBBF24"/>
-    <text x="729" y="165" font-size="13.5" font-weight="600" fill="#F8FAFC">Pesquisador</text>
-    <text x="1190" y="165" font-size="12.5" font-weight="600" fill="#FDE68A" text-anchor="end">Haiku · Read / Grep / Web</text>
+    <rect x="446" y="368" width="388" height="64" rx="12" fill="#111114" stroke="#27272A"/>
+    <text x="470" y="396" font-size="13.5" font-weight="700" fill="#FAFAFA">context-mode v2.2.23</text>
+    <text x="470" y="416" font-size="11.5" fill="#A1A1AA">Sandbox + SQLite FTS5 · corta saída bruta</text>
 
-    <rect x="685" y="194" width="525" height="44" rx="12" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.14"/>
-    <circle cx="709" cy="216" r="6" fill="#FB923C"/>
-    <text x="729" y="221" font-size="13.5" font-weight="600" fill="#F8FAFC">Arquiteto / Anti-loop (2x erro)</text>
-    <text x="1190" y="221" font-size="12.5" font-weight="600" fill="#FDBA74" text-anchor="end">Opus · briefing limpo</text>
-
-    <rect x="685" y="250" width="525" height="44" rx="12" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.14"/>
-    <circle cx="709" cy="272" r="6" fill="#FB7185"/>
-    <text x="729" y="277" font-size="13.5" font-weight="600" fill="#F8FAFC">Execução Principal</text>
-    <text x="1190" y="277" font-size="12.5" font-weight="600" fill="#FDA4AF" text-anchor="end">Sonnet · Médio / Alto</text>
-
-    <rect x="685" y="306" width="525" height="44" rx="12" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.14"/>
-    <circle cx="709" cy="328" r="6" fill="#34D399"/>
-    <text x="729" y="333" font-size="13.5" font-weight="600" fill="#F8FAFC">Limpeza Segura (3 fases)</text>
-    <text x="1190" y="333" font-size="12.5" font-weight="600" fill="#6EE7B7" text-anchor="end">otimizar-contexto.md · backup</text>
+    <rect x="852" y="368" width="388" height="64" rx="12" fill="#111114" stroke="#27272A"/>
+    <text x="876" y="396" font-size="13.5" font-weight="700" fill="#FAFAFA">Tradeoff real</text>
+    <text x="876" y="416" font-size="11.5" fill="#A1A1AA">+ tempo por etapa · − tokens e menos loops</text>
   </g>
-
-  <!-- Bottom Glass Summary Strip -->
-  <rect x="40" y="388" width="388" height="76" rx="18" fill="url(#cardGlass)" stroke="#FFFFFF" stroke-opacity="0.2"/>
-  <text x="64" y="420" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="14" font-weight="700" fill="#34D399">fastsh v1.6.0</text>
-  <text x="64" y="444" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="12" fill="#CBD5E1">Windows runner + hook PreToolUse · SHA256</text>
-
-  <rect x="446" y="388" width="388" height="76" rx="18" fill="url(#cardGlass)" stroke="#FFFFFF" stroke-opacity="0.2"/>
-  <text x="470" y="420" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="14" font-weight="700" fill="#38BDF8">context-mode v2.2.23</text>
-  <text x="470" y="444" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="12" fill="#CBD5E1">Sandbox + SQLite FTS5 · corta saída bruta</text>
-
-  <rect x="852" y="388" width="388" height="76" rx="18" fill="url(#cardGlass)" stroke="#FFFFFF" stroke-opacity="0.2"/>
-  <text x="876" y="420" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="14" font-weight="700" fill="#FBBF24">Tradeoff Real</text>
-  <text x="876" y="444" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="12" fill="#CBD5E1">+ tempo por etapa · − tokens e menos loops</text>
 </svg>

@@ -1,116 +1,71 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 390" width="1280" height="390" role="img" aria-label="Multi-Agent Workflow Automation — Liquid Glass Banner">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="1280" height="340" role="img" aria-label="Multi-Agent Workflow Automation">
   <defs>
-    <linearGradient id="canvasBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#050814"/>
-      <stop offset="50%" stop-color="#0A1024"/>
-      <stop offset="100%" stop-color="#070B18"/>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090B"/>
+      <stop offset="100%" stop-color="#111114"/>
     </linearGradient>
-
-    <!-- Soft ambient liquid orbs behind glass -->
-    <radialGradient id="orbCyan" cx="22%" cy="28%" r="42%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.52"/>
-      <stop offset="55%" stop-color="#2563EB" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    <radialGradient id="blueGlow" cx="18%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="orbViolet" cx="56%" cy="80%" r="40%">
-      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.42"/>
-      <stop offset="60%" stop-color="#4F46E5" stop-opacity="0.1"/>
-      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0"/>
+    <radialGradient id="claudeGlow" cx="85%" cy="78%" r="45%">
+      <stop offset="0%" stop-color="#D97757" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#D97757" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="orbAmber" cx="84%" cy="30%" r="36%">
-      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.44"/>
-      <stop offset="55%" stop-color="#EA580C" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#EA580C" stop-opacity="0"/>
-    </radialGradient>
-
-    <!-- Glass card surface & specular rims -->
-    <linearGradient id="glassFill" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.14"/>
-      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.05"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.09"/>
-    </linearGradient>
-    <linearGradient id="glassRim" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.52"/>
-      <stop offset="35%" stop-color="#93C5FD" stop-opacity="0.22"/>
-      <stop offset="70%" stop-color="#FFFFFF" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#FDBA74" stop-opacity="0.34"/>
-    </linearGradient>
-    <linearGradient id="pillGloss" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.07"/>
+    <linearGradient id="glass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.06"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.02"/>
     </linearGradient>
-    <linearGradient id="topSheen" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.65"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    <linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.14"/>
     </linearGradient>
-    <filter id="softBlur" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="28"/>
-    </filter>
   </defs>
 
-  <!-- Base Canvas -->
-  <rect width="1280" height="390" rx="26" fill="url(#canvasBg)"/>
+  <rect width="1280" height="340" rx="20" fill="url(#bg)"/>
+  <rect width="1280" height="340" rx="20" fill="url(#blueGlow)"/>
+  <rect width="1280" height="340" rx="20" fill="url(#claudeGlow)"/>
+  <rect x="0.75" y="0.75" width="1278.5" height="338.5" rx="19.25" fill="none" stroke="#27272A" stroke-width="1.5"/>
 
-  <!-- Ambient Liquid Color Spheres -->
-  <g filter="url(#softBlur)">
-    <circle cx="250" cy="110" r="170" fill="#38BDF8" fill-opacity="0.48"/>
-    <circle cx="670" cy="310" r="185" fill="#6366F1" fill-opacity="0.38"/>
-    <circle cx="1070" cy="120" r="165" fill="#F97316" fill-opacity="0.38"/>
-  </g>
-  <rect width="1280" height="390" rx="26" fill="url(#orbCyan)"/>
-  <rect width="1280" height="390" rx="26" fill="url(#orbViolet)"/>
-  <rect width="1280" height="390" rx="26" fill="url(#orbAmber)"/>
+  <!-- Glass Container -->
+  <rect x="36" y="32" width="1208" height="276" rx="16" fill="url(#glass)" stroke="url(#rim)" stroke-width="1"/>
 
-  <!-- Main Liquid Glass Panel -->
-  <rect x="34" y="30" width="1212" height="330" rx="24" fill="url(#glassFill)" stroke="url(#glassRim)" stroke-width="1.4"/>
-  <!-- Specular top edge highlight -->
-  <line x1="120" y1="31.2" x2="1160" y2="31.2" stroke="url(#topSheen)" stroke-width="1.6"/>
+  <!-- Top meta line -->
+  <g font-family="Segoe UI, Inter, -apple-system, sans-serif">
+    <circle cx="76" cy="70" r="4" fill="#3B82F6"/>
+    <circle cx="90" cy="70" r="4" fill="#D97757"/>
+    <text x="106" y="74" font-size="11" font-weight="600" fill="#A1A1AA" letter-spacing="1.4">WINDOWS · AUTO-INSTALL · ANTIGRAVITY &amp; CLAUDE CODE</text>
 
-  <!-- Status GlassBadge -->
-  <rect x="74" y="64" width="290" height="30" rx="15" fill="url(#pillGloss)" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1"/>
-  <circle cx="94" cy="79" r="4.5" fill="#34D399"/>
-  <text x="108" y="83.5" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0" letter-spacing="1">WINDOWS · AUTO-INSTALL · v2</text>
-
-  <!-- Title & Subtitle -->
-  <text x="74" y="152" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="48" font-weight="800" fill="#FFFFFF" letter-spacing="-1">Multi-Agent Workflow Automation</text>
-  <text x="74" y="188" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="18" font-weight="400" fill="#CBD5E1" fill-opacity="0.9">Orquestração de modelos, economia de contexto e instalação automática em 1 pedido.</text>
-
-  <!-- Floating Glass Pills: Antigravity Track -->
-  <g font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600" text-anchor="middle">
-    <text x="74" y="246" text-anchor="start" font-size="11" font-weight="700" fill="#7DD3FC" letter-spacing="1.4">ANTIGRAVITY</text>
-
-    <rect x="192" y="222" width="188" height="38" rx="19" fill="url(#pillGloss)" stroke="#7DD3FC" stroke-opacity="0.52" stroke-width="1.2"/>
-    <text x="286" y="246" fill="#F0F9FF">Hydrogen · Pesquisa</text>
-
-    <rect x="394" y="222" width="188" height="38" rx="19" fill="url(#pillGloss)" stroke="#60A5FA" stroke-opacity="0.55" stroke-width="1.2"/>
-    <text x="488" y="246" fill="#EFF6FF">Helium · Execução</text>
-
-    <rect x="596" y="222" width="188" height="38" rx="19" fill="url(#pillGloss)" stroke="#818CF8" stroke-opacity="0.55" stroke-width="1.2"/>
-    <text x="690" y="246" fill="#EEF2FF">Neon · Planejamento</text>
-
-    <rect x="798" y="222" width="194" height="38" rx="19" fill="url(#pillGloss)" stroke="#A78BFA" stroke-opacity="0.55" stroke-width="1.2"/>
-    <text x="895" y="246" fill="#F5F3FF">Carbon · Anti-loop</text>
-
-    <rect x="1006" y="222" width="188" height="38" rx="19" fill="url(#pillGloss)" stroke="#34D399" stroke-opacity="0.52" stroke-width="1.2"/>
-    <text x="1100" y="246" fill="#ECFDF5">flash · Browser</text>
+    <text x="72" y="138" font-size="44" font-weight="700" fill="#FAFAFA" letter-spacing="-1">Multi-Agent Workflow Automation</text>
+    <text x="72" y="172" font-size="16.5" font-weight="400" fill="#A1A1AA">Orquestração por camadas, controle de contexto e provisionamento automático em 1 comando.</text>
   </g>
 
-  <!-- Floating Glass Pills: Claude Code Track -->
-  <g font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600" text-anchor="middle">
-    <text x="74" y="302" text-anchor="start" font-size="11" font-weight="700" fill="#FCD34D" letter-spacing="1.4">CLAUDE CODE</text>
+  <!-- Antigravity row (blue accent only) -->
+  <g font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="12" font-weight="600">
+    <text x="72" y="226" fill="#60A5FA" font-size="10.5" font-weight="700" letter-spacing="1.3">ANTIGRAVITY</text>
+    <rect x="190" y="206" width="180" height="32" rx="8" fill="#18181B" stroke="#3B82F6" stroke-opacity="0.45"/>
+    <text x="280" y="226" fill="#E4E4E7" text-anchor="middle">Hydrogen · Pesquisa</text>
+    <rect x="382" y="206" width="180" height="32" rx="8" fill="#18181B" stroke="#3B82F6" stroke-opacity="0.45"/>
+    <text x="472" y="226" fill="#E4E4E7" text-anchor="middle">Helium · Execução</text>
+    <rect x="574" y="206" width="180" height="32" rx="8" fill="#18181B" stroke="#3B82F6" stroke-opacity="0.45"/>
+    <text x="664" y="226" fill="#E4E4E7" text-anchor="middle">Neon · Planejamento</text>
+    <rect x="766" y="206" width="180" height="32" rx="8" fill="#18181B" stroke="#3B82F6" stroke-opacity="0.45"/>
+    <text x="856" y="226" fill="#E4E4E7" text-anchor="middle">Carbon · Anti-loop</text>
+    <rect x="958" y="206" width="140" height="32" rx="8" fill="#18181B" stroke="#3F3F46"/>
+    <text x="1028" y="226" fill="#A1A1AA" text-anchor="middle">flash · Browser</text>
+  </g>
 
-    <rect x="192" y="278" width="210" height="38" rx="19" fill="url(#pillGloss)" stroke="#FCD34D" stroke-opacity="0.48" stroke-width="1.2"/>
-    <text x="297" y="302" fill="#FFFBEB">Haiku · Pesquisador</text>
-
-    <rect x="416" y="278" width="210" height="38" rx="19" fill="url(#pillGloss)" stroke="#FB923C" stroke-opacity="0.52" stroke-width="1.2"/>
-    <text x="521" y="302" fill="#FFF7ED">Opus · Arquiteto</text>
-
-    <rect x="640" y="278" width="210" height="38" rx="19" fill="url(#pillGloss)" stroke="#FB7185" stroke-opacity="0.5" stroke-width="1.2"/>
-    <text x="745" y="302" fill="#FFF1F2">Sonnet · Execução</text>
-
-    <rect x="864" y="278" width="330" height="38" rx="19" fill="#0F172A" fill-opacity="0.42" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1"/>
-    <text x="1029" y="302" fill="#E2E8F0">fastsh · context-mode · superpowers</text>
+  <!-- Claude Code row (terracotta orange accent only) -->
+  <g font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="12" font-weight="600">
+    <text x="72" y="274" fill="#D97757" font-size="10.5" font-weight="700" letter-spacing="1.3">CLAUDE CODE</text>
+    <rect x="190" y="254" width="180" height="32" rx="8" fill="#18181B" stroke="#D97757" stroke-opacity="0.5"/>
+    <text x="280" y="274" fill="#E4E4E7" text-anchor="middle">Haiku · Pesquisador</text>
+    <rect x="382" y="254" width="180" height="32" rx="8" fill="#18181B" stroke="#D97757" stroke-opacity="0.5"/>
+    <text x="472" y="274" fill="#E4E4E7" text-anchor="middle">Opus · Arquiteto</text>
+    <rect x="574" y="254" width="180" height="32" rx="8" fill="#18181B" stroke="#D97757" stroke-opacity="0.5"/>
+    <text x="664" y="274" fill="#E4E4E7" text-anchor="middle">Sonnet · Execução</text>
+    <rect x="766" y="254" width="332" height="32" rx="8" fill="#18181B" stroke="#3F3F46"/>
+    <text x="932" y="274" fill="#A1A1AA" text-anchor="middle">fastsh · context-mode · superpowers</text>
   </g>
 </svg>
