@@ -1,8 +1,8 @@
 <div align="center">
 
-# ⚡ Multi-Agent Workflow Automation
+<img src="assets/banner.svg" alt="Multi-Agent Workflow Automation" width="100%" />
 
-**Orquestração de modelos, subagentes, economia de contexto e instalação automática em 1 pedido para Antigravity e Claude Code (Windows).**
+<br/><br/>
 
 ![Platform](https://img.shields.io/badge/OS-Windows%2010%2F11-0078D6?style=flat-square&logo=windows)
 ![Antigravity](https://img.shields.io/badge/Antigravity-Gemini%204%20Pipeline-4285F4?style=flat-square&logo=google)
