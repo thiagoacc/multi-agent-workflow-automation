@@ -48,37 +48,7 @@ cd multi-agent-workflow-automation
 
 ## 🧭 Painel da Arquitetura
 
-```mermaid
-flowchart TB
-    subgraph AGY["🟦 Antigravity — Esteira Local"]
-        direction LR
-        A1["⚡ Principal / Execução\nGemini Helium (Medium)"]
-        A2["🔎 Pesquisa / Leitura\nGemini Hydrogen (Medium)"]
-        A3["🧠 Planejamento\nGemini Neon (Medium)"]
-        A4["🛡️ Anti-loop / Revisão\nGemini Carbon (Medium)"]
-        A5["🌐 Navegador\nflash"]
-
-        A1 -->|"Busca ampla"| A2
-        A1 -->|"3+ arquivos"| A3
-        A3 -->|"Plano em etapas"| A1
-        A1 -->|"Falhou 2x"| A3
-        A3 -->|"Ainda travou"| A4
-        A4 -->|"Causa raiz + plano"| A1
-        A1 -->|"Web UI"| A5
-    end
-
-    subgraph CC["🟧 Claude Code — Esteira Local"]
-        direction LR
-        C1["⚡ Principal / Execução\nSonnet (Médio / Alto)"]
-        C2["🔎 Pesquisador\nHaiku (leitura + web)"]
-        C3["🧠 Arquiteto\nOpus (somente leitura)"]
-
-        C1 -->|"Busca / docs"| C2
-        C2 -->|"Dossiê curto"| C3
-        C3 -->|"Plano cirúrgico"| C1
-        C1 -->|"Erro 2x seguidas"| C3
-    end
-```
+<img src="assets/dashboard.svg" alt="Dashboard de Arquitetura Multi-Agente" width="100%" />
 
 ---
 
