@@ -1,88 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 460" width="1280" height="460" role="img" aria-label="Arquitetura Antigravity e Claude Code">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420" role="img" aria-label="Esteiras de Agentes — Spotify Editorial">
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#09090B"/>
-      <stop offset="100%" stop-color="#0F0F12"/>
+    <linearGradient id="agyHead" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
     </linearGradient>
-    <linearGradient id="card" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.05"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.015"/>
+    <linearGradient id="ccHead" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D97757"/>
+      <stop offset="100%" stop-color="#9A3412"/>
     </linearGradient>
   </defs>
 
-  <rect width="1280" height="460" rx="20" fill="url(#bg)"/>
-  <rect x="0.75" y="0.75" width="1278.5" height="458.5" rx="19.25" fill="none" stroke="#27272A" stroke-width="1.5"/>
-
-  <text x="48" y="48" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#71717A" letter-spacing="1.6">ARQUITETURA OPERACIONAL · DIVISÃO POR MODELO E ESCALONAMENTO</text>
-
-  <!-- Antigravity Card (Blue accent) -->
-  <rect x="40" y="70" width="585" height="278" rx="16" fill="url(#card)" stroke="#27272A" stroke-width="1.2"/>
-  <rect x="40" y="70" width="585" height="3" rx="1.5" fill="#3B82F6"/>
-  <text x="68" y="108" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="18" font-weight="700" fill="#FAFAFA">Antigravity</text>
-  <text x="595" y="107" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#60A5FA" text-anchor="end">GEMINI 4 PIPELINE</text>
+  <rect width="1280" height="420" rx="22" fill="#121212"/>
+  <rect x="0.75" y="0.75" width="1278.5" height="418.5" rx="21.25" fill="none" stroke="#27272A" stroke-width="1.5"/>
 
   <g font-family="Segoe UI, Inter, -apple-system, sans-serif">
-    <rect x="68" y="128" width="529" height="42" rx="8" fill="#18181B" stroke="#27272A"/>
-    <circle cx="90" cy="149" r="4" fill="#3B82F6"/>
-    <text x="108" y="154" font-size="13" font-weight="600" fill="#E4E4E7">Pesquisa e leitura</text>
-    <text x="577" y="154" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="end">Hydrogen (Medium) · research</text>
+    <text x="52" y="54" font-size="11.5" font-weight="800" fill="#A1A1AA" letter-spacing="1.8">FAIXAS DE EXECUÇÃO · ANTI-LOOP AUTOMÁTICO</text>
 
-    <rect x="68" y="180" width="529" height="42" rx="8" fill="#18181B" stroke="#27272A"/>
-    <circle cx="90" cy="201" r="4" fill="#3B82F6"/>
-    <text x="108" y="206" font-size="13" font-weight="600" fill="#E4E4E7">Principal e execução</text>
-    <text x="577" y="206" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="end">Helium (Medium)</text>
+    <!-- Track 1 Header: Antigravity -->
+    <rect x="52" y="76" width="568" height="46" rx="10" fill="url(#agyHead)"/>
+    <text x="76" y="105" font-size="18" font-weight="900" fill="#FFFFFF">ANTIGRAVITY</text>
+    <text x="598" y="104" font-size="11.5" font-weight="700" fill="#FFFFFF" fill-opacity="0.88" text-anchor="end">GEMINI 4</text>
 
-    <rect x="68" y="232" width="529" height="42" rx="8" fill="#18181B" stroke="#27272A"/>
-    <circle cx="90" cy="253" r="4" fill="#60A5FA"/>
-    <text x="108" y="258" font-size="13" font-weight="600" fill="#E4E4E7">Plano / 1ª escalada (2x erro)</text>
-    <text x="577" y="258" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="end">Neon (Medium) · somente leitura</text>
+    <!-- AGY Rows -->
+    <rect x="52" y="134" width="568" height="50" rx="10" fill="#18181B"/>
+    <text x="76" y="164" font-size="14" font-weight="800" fill="#3B82F6">01</text>
+    <text x="112" y="164" font-size="14.5" font-weight="700" fill="#FFFFFF">Hydrogen (Medium)</text>
+    <text x="598" y="164" font-size="12.5" font-weight="600" fill="#A1A1AA" text-anchor="end">Pesquisa e leitura · research</text>
 
-    <rect x="68" y="284" width="529" height="42" rx="8" fill="#18181B" stroke="#27272A"/>
-    <circle cx="90" cy="305" r="4" fill="#2563EB"/>
-    <text x="108" y="310" font-size="13" font-weight="600" fill="#E4E4E7">Revisão / 2ª escalada</text>
-    <text x="577" y="310" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="end">Carbon (Medium) → volta ao Helium</text>
-  </g>
+    <rect x="52" y="194" width="568" height="50" rx="10" fill="#18181B"/>
+    <text x="76" y="224" font-size="14" font-weight="800" fill="#3B82F6">02</text>
+    <text x="112" y="224" font-size="14.5" font-weight="700" fill="#FFFFFF">Helium (Medium)</text>
+    <text x="598" y="224" font-size="12.5" font-weight="600" fill="#A1A1AA" text-anchor="end">Principal e execução diária</text>
 
-  <!-- Claude Code Card (Terracotta orange accent) -->
-  <rect x="655" y="70" width="585" height="278" rx="16" fill="url(#card)" stroke="#27272A" stroke-width="1.2"/>
-  <rect x="655" y="70" width="585" height="3" rx="1.5" fill="#D97757"/>
-  <text x="683" y="108" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="18" font-weight="700" fill="#FAFAFA">Claude Code</text>
-  <text x="1210" y="107" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#D97757" text-anchor="end">ESTEIRA /ESTRUTURAR</text>
+    <rect x="52" y="254" width="568" height="50" rx="10" fill="#18181B"/>
+    <text x="76" y="284" font-size="14" font-weight="800" fill="#3B82F6">03</text>
+    <text x="112" y="284" font-size="14.5" font-weight="700" fill="#FFFFFF">Neon (Medium)</text>
+    <text x="598" y="284" font-size="12.5" font-weight="600" fill="#A1A1AA" text-anchor="end">Plano · 1ª escalada (2x erro)</text>
 
-  <g font-family="Segoe UI, Inter, -apple-system, sans-serif">
-    <rect x="683" y="128" width="529" height="42" rx="8" fill="#18181B" stroke="#27272A"/>
-    <circle cx="705" cy="149" r="4" fill="#D97757"/>
-    <text x="723" y="154" font-size="13" font-weight="600" fill="#E4E4E7">Pesquisador</text>
-    <text x="1192" y="154" font-size="12" font-weight="600" fill="#E6A995" text-anchor="end">Haiku · Read / Grep / Web</text>
+    <rect x="52" y="314" width="568" height="50" rx="10" fill="#18181B"/>
+    <text x="76" y="344" font-size="14" font-weight="800" fill="#3B82F6">04</text>
+    <text x="112" y="344" font-size="14.5" font-weight="700" fill="#FFFFFF">Carbon (Medium)</text>
+    <text x="598" y="344" font-size="12.5" font-weight="600" fill="#A1A1AA" text-anchor="end">2ª escalada → volta ao Helium</text>
 
-    <rect x="683" y="180" width="529" height="42" rx="8" fill="#18181B" stroke="#27272A"/>
-    <circle cx="705" cy="201" r="4" fill="#D97757"/>
-    <text x="723" y="206" font-size="13" font-weight="600" fill="#E4E4E7">Arquiteto / Anti-loop (2x erro)</text>
-    <text x="1192" y="206" font-size="12" font-weight="600" fill="#E6A995" text-anchor="end">Opus · briefing limpo</text>
+    <!-- Track 2 Header: Claude Code -->
+    <rect x="660" y="76" width="568" height="46" rx="10" fill="url(#ccHead)"/>
+    <text x="684" y="105" font-size="18" font-weight="900" fill="#FFFFFF">CLAUDE CODE</text>
+    <text x="1206" y="104" font-size="11.5" font-weight="700" fill="#FFFFFF" fill-opacity="0.88" text-anchor="end">/ESTRUTURAR</text>
 
-    <rect x="683" y="232" width="529" height="42" rx="8" fill="#18181B" stroke="#27272A"/>
-    <circle cx="705" cy="253" r="4" fill="#D97757"/>
-    <text x="723" y="258" font-size="13" font-weight="600" fill="#E4E4E7">Execução principal</text>
-    <text x="1192" y="258" font-size="12" font-weight="600" fill="#E6A995" text-anchor="end">Sonnet · Médio / Alto</text>
+    <!-- Claude Rows -->
+    <rect x="660" y="134" width="568" height="50" rx="10" fill="#18181B"/>
+    <text x="684" y="164" font-size="14" font-weight="800" fill="#D97757">01</text>
+    <text x="720" y="164" font-size="14.5" font-weight="700" fill="#FFFFFF">Haiku · Pesquisador</text>
+    <text x="1206" y="164" font-size="12.5" font-weight="600" fill="#A1A1AA" text-anchor="end">Read / Grep / WebFetch</text>
 
-    <rect x="683" y="284" width="529" height="42" rx="8" fill="#18181B" stroke="#27272A"/>
-    <circle cx="705" cy="305" r="4" fill="#71717A"/>
-    <text x="723" y="310" font-size="13" font-weight="600" fill="#E4E4E7">Limpeza segura (3 fases)</text>
-    <text x="1192" y="310" font-size="12" font-weight="600" fill="#A1A1AA" text-anchor="end">otimizar-contexto.md · backup</text>
-  </g>
+    <rect x="660" y="194" width="568" height="50" rx="10" fill="#18181B"/>
+    <text x="684" y="224" font-size="14" font-weight="800" fill="#D97757">02</text>
+    <text x="720" y="224" font-size="14.5" font-weight="700" fill="#FFFFFF">Opus · Arquiteto</text>
+    <text x="1206" y="224" font-size="12.5" font-weight="600" fill="#A1A1AA" text-anchor="end">Plano limpo · anti-loop 2x</text>
 
-  <!-- Bottom Sober Strip -->
-  <g font-family="Segoe UI, Inter, -apple-system, sans-serif">
-    <rect x="40" y="368" width="388" height="64" rx="12" fill="#111114" stroke="#27272A"/>
-    <text x="64" y="396" font-size="13.5" font-weight="700" fill="#FAFAFA">fastsh v1.6.0</text>
-    <text x="64" y="416" font-size="11.5" fill="#A1A1AA">Runner Windows + hook PreToolUse · SHA256</text>
+    <rect x="660" y="254" width="568" height="50" rx="10" fill="#18181B"/>
+    <text x="684" y="284" font-size="14" font-weight="800" fill="#D97757">03</text>
+    <text x="720" y="284" font-size="14.5" font-weight="700" fill="#FFFFFF">Sonnet · Execução</text>
+    <text x="1206" y="284" font-size="12.5" font-weight="600" fill="#A1A1AA" text-anchor="end">Médio padrão / Alto crítico</text>
 
-    <rect x="446" y="368" width="388" height="64" rx="12" fill="#111114" stroke="#27272A"/>
-    <text x="470" y="396" font-size="13.5" font-weight="700" fill="#FAFAFA">context-mode v2.2.23</text>
-    <text x="470" y="416" font-size="11.5" fill="#A1A1AA">Sandbox + SQLite FTS5 · corta saída bruta</text>
+    <rect x="660" y="314" width="568" height="50" rx="10" fill="#18181B"/>
+    <text x="684" y="344" font-size="14" font-weight="800" fill="#A1A1AA">04</text>
+    <text x="720" y="344" font-size="14.5" font-weight="700" fill="#FFFFFF">otimizar-contexto.md</text>
+    <text x="1206" y="344" font-size="12.5" font-weight="600" fill="#A1A1AA" text-anchor="end">Auditoria + backup em 3 fases</text>
 
-    <rect x="852" y="368" width="388" height="64" rx="12" fill="#111114" stroke="#27272A"/>
-    <text x="876" y="396" font-size="13.5" font-weight="700" fill="#FAFAFA">Tradeoff real</text>
-    <text x="876" y="416" font-size="11.5" fill="#A1A1AA">+ tempo por etapa · − tokens e menos loops</text>
+    <!-- Bottom footer note -->
+    <text x="52" y="394" font-size="12" font-weight="600" fill="#71717A">Navegador (browser): flash   ·   Tradeoff real: + tempo por etapa / − tokens e menos loops</text>
   </g>
 </svg>

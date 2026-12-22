@@ -1,69 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 390" width="1280" height="390" role="img" aria-label="Métricas Reais de Otimização">
-  <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#09090B"/>
-      <stop offset="100%" stop-color="#0F0F12"/>
-    </linearGradient>
-    <linearGradient id="card" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.05"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.015"/>
-    </linearGradient>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="1280" height="340" role="img" aria-label="Métricas Reais — Spotify Bold">
+  <rect width="1280" height="340" rx="22" fill="#121212"/>
+  <rect x="0.75" y="0.75" width="1278.5" height="338.5" rx="21.25" fill="none" stroke="#27272A" stroke-width="1.5"/>
 
-  <rect width="1280" height="390" rx="20" fill="url(#bg)"/>
-  <rect x="0.75" y="0.75" width="1278.5" height="388.5" rx="19.25" fill="none" stroke="#27272A" stroke-width="1.5"/>
-
-  <text x="48" y="48" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#71717A" letter-spacing="1.6">MÉTRICAS REAIS MEDIDAS NESTE COMPUTADOR (ANTES vs DEPOIS)</text>
-
-  <!-- KPI Row -->
   <g font-family="Segoe UI, Inter, -apple-system, sans-serif">
-    <rect x="40" y="68" width="285" height="104" rx="14" fill="url(#card)" stroke="#27272A"/>
-    <text x="64" y="98" font-size="11" font-weight="600" fill="#71717A" letter-spacing="0.8">SKILLS GLOBAIS (CLAUDE)</text>
-    <text x="64" y="136" font-size="36" font-weight="700" fill="#D97757">-85,6%</text>
-    <text x="64" y="156" font-size="11.5" fill="#A1A1AA">397 → 57 ativas (340 em backup)</text>
+    <text x="52" y="54" font-size="11.5" font-weight="800" fill="#A1A1AA" letter-spacing="1.8">RESULTADOS MEDIDOS NESTE PC · ANTES vs DEPOIS</text>
 
-    <rect x="345" y="68" width="285" height="104" rx="14" fill="url(#card)" stroke="#27272A"/>
-    <text x="369" y="98" font-size="11" font-weight="600" fill="#71717A" letter-spacing="0.8">PLUGINS DESLIGADOS</text>
-    <text x="369" y="136" font-size="36" font-weight="700" fill="#FAFAFA">13</text>
-    <text x="369" y="156" font-size="11.5" fill="#A1A1AA">@synced: false no projeto</text>
+    <!-- 3 Bold Stat Blocks -->
+    <rect x="52" y="76" width="376" height="120" rx="14" fill="#18181B" stroke="#27272A"/>
+    <text x="78" y="136" font-size="52" font-weight="900" fill="#D97757" letter-spacing="-1.5">-85,6%</text>
+    <text x="78" y="164" font-size="12" font-weight="800" fill="#FFFFFF" letter-spacing="0.8">SKILLS GLOBAIS NO CLAUDE</text>
+    <text x="78" y="182" font-size="12" fill="#A1A1AA">397 → 57 ativas (340 backup)</text>
 
-    <rect x="650" y="68" width="285" height="104" rx="14" fill="url(#card)" stroke="#27272A"/>
-    <text x="674" y="98" font-size="11" font-weight="600" fill="#71717A" letter-spacing="0.8">MCPS REMOVIDOS</text>
-    <text x="674" y="136" font-size="36" font-weight="700" fill="#FAFAFA">3</text>
-    <text x="674" y="156" font-size="11.5" fill="#A1A1AA">omni-video-agent · rea · apify</text>
+    <rect x="452" y="76" width="376" height="120" rx="14" fill="#18181B" stroke="#27272A"/>
+    <text x="478" y="136" font-size="52" font-weight="900" fill="#3B82F6" letter-spacing="-1.5">13 + 3</text>
+    <text x="478" y="164" font-size="12" font-weight="800" fill="#FFFFFF" letter-spacing="0.8">PLUGINS E MCPS CORTADOS</text>
+    <text x="478" y="182" font-size="12" fill="#A1A1AA">13 @synced off · 3 MCPs removidos</text>
 
-    <rect x="955" y="68" width="285" height="104" rx="14" fill="url(#card)" stroke="#27272A"/>
-    <text x="979" y="98" font-size="11" font-weight="600" fill="#71717A" letter-spacing="0.8">BASE DE CONTEXTO (CLAUDE)</text>
-    <text x="979" y="136" font-size="36" font-weight="700" fill="#3B82F6">107,9k</text>
-    <text x="979" y="156" font-size="11.5" fill="#A1A1AA">referência inicial (27% de 400k)</text>
-  </g>
+    <rect x="852" y="76" width="376" height="120" rx="14" fill="#18181B" stroke="#27272A"/>
+    <text x="878" y="136" font-size="52" font-weight="900" fill="#FFFFFF" letter-spacing="-1.5">107,9k</text>
+    <text x="878" y="164" font-size="12" font-weight="800" fill="#FFFFFF" letter-spacing="0.8">BASE DE CONTEXTO INICIAL</text>
+    <text x="878" y="182" font-size="12" fill="#A1A1AA">27% de 400k · 0 arquivos apagados</text>
 
-  <!-- Bar Chart Card -->
-  <rect x="40" y="192" width="760" height="162" rx="14" fill="url(#card)" stroke="#27272A"/>
-  <g font-family="Segoe UI, Inter, -apple-system, sans-serif">
-    <text x="68" y="224" font-size="13.5" font-weight="700" fill="#FAFAFA">Skills globais carregadas no Claude Code</text>
+    <!-- Bold Progress Bar -->
+    <text x="52" y="238" font-size="13" font-weight="800" fill="#FFFFFF">ANTES</text>
+    <text x="1228" y="238" font-size="13" font-weight="800" fill="#D97757" text-anchor="end">397 SKILLS</text>
+    <rect x="52" y="248" width="1176" height="18" rx="9" fill="#27272A"/>
+    <rect x="52" y="248" width="1176" height="18" rx="9" fill="#D97757"/>
 
-    <text x="68" y="260" font-size="12" font-weight="500" fill="#A1A1AA">Antes (340 backup + 57 ativas)</text>
-    <text x="768" y="260" font-size="12" font-weight="700" fill="#D97757" text-anchor="end">397</text>
-    <rect x="68" y="270" width="700" height="18" rx="9" fill="#18181B"/>
-    <rect x="68" y="270" width="700" height="18" rx="9" fill="#D97757"/>
-
-    <text x="68" y="314" font-size="12" font-weight="500" fill="#A1A1AA">Depois (ativas + sob demanda via skillOverrides)</text>
-    <text x="768" y="314" font-size="12" font-weight="700" fill="#60A5FA" text-anchor="end">57</text>
-    <rect x="68" y="324" width="700" height="18" rx="9" fill="#18181B"/>
-    <rect x="68" y="324" width="101" height="18" rx="9" fill="#3B82F6"/>
-  </g>
-
-  <!-- Ring Chart Card -->
-  <rect x="822" y="192" width="418" height="162" rx="14" fill="url(#card)" stroke="#27272A"/>
-  <g font-family="Segoe UI, Inter, -apple-system, sans-serif">
-    <circle cx="912" cy="273" r="48" fill="none" stroke="#27272A" stroke-width="11"/>
-    <circle cx="912" cy="273" r="48" fill="none" stroke="#3B82F6" stroke-width="11" stroke-linecap="round" stroke-dasharray="258.2 301.6" transform="rotate(-90 912 273)"/>
-    <text x="912" y="279" font-size="19" font-weight="700" fill="#FAFAFA" text-anchor="middle">85,6%</text>
-
-    <text x="986" y="246" font-size="14" font-weight="700" fill="#FAFAFA">Limpeza não destrutiva</text>
-    <text x="986" y="270" font-size="12" fill="#A1A1AA">340 globais + 5 locais em backup</text>
-    <text x="986" y="292" font-size="12" fill="#E4E4E7">0 arquivos apagados</text>
-    <text x="986" y="314" font-size="11.5" fill="#71717A">GitHub · Supabase · Vercel ativos</text>
+    <text x="52" y="294" font-size="13" font-weight="800" fill="#FFFFFF">DEPOIS</text>
+    <text x="1228" y="294" font-size="13" font-weight="800" fill="#3B82F6" text-anchor="end">57 SKILLS</text>
+    <rect x="52" y="304" width="1176" height="18" rx="9" fill="#27272A"/>
+    <rect x="52" y="304" width="169" height="18" rx="9" fill="#3B82F6"/>
   </g>
 </svg>
